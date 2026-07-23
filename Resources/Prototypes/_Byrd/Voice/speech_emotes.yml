@@ -1,0 +1,86 @@
+#Shadowkin emote love - sounds edited and icons made by 7wuf
+- type: emote
+  id: ShadowkinRumble
+  name: chat-emote-name-skrumble
+  icon: _Byrd/Interface/Emotes/marrumble.png
+  category: Vocal
+  whitelist:
+    tags:
+    - ShadowkinEmotes
+  blacklist:
+    components:
+    - BorgChassis
+  chatMessages: ["chat-emote-msg-skrumble"]
+  chatTriggers:
+    - rumble
+    - rumbles
+    - rumbled
+    - chitter
+    - chitters
+    - chittered
+    - coo
+    - coos
+    - cooed
+
+- type: emote
+  id: ShadowkinGrowl
+  name: chat-emote-name-skgrowl
+  icon: _Byrd/Interface/Emotes/margrowl.png
+  category: Vocal
+  whitelist:
+    tags:
+    - ShadowkinEmotes
+  blacklist:
+    components:
+    - BorgChassis
+  chatMessages: ["chat-emote-msg-skgrowl"]
+  chatTriggers:
+    - growl
+    - growls
+    - growled
+    - hiss
+    - hisses
+    - hissed
+
+- type: emote
+  id: ShadowkinTrill
+  name: chat-emote-name-sktrill
+  icon: _Byrd/Interface/Emotes/marpurr.png
+  category: Vocal
+  whitelist:
+    tags:
+    - ShadowkinEmotes
+  blacklist:
+    components:
+    - BorgChassis
+  chatMessages: ["chat-emote-msg-sktrill"]
+  chatTriggers:
+    - trill
+    - trills
+    - trilled
+    - purr
+    - purrs
+    - purred
+
+- type: emote
+  id: ShadowkinChirp
+  name: chat-emote-name-skchirp
+  icon: _Byrd/Interface/Emotes/marchirp.png
+  category: Vocal
+  whitelist:
+    tags:
+    - ShadowkinEmotes
+  blacklist:
+    components:
+    - BorgChassis
+  chatMessages: ["chat-emote-msg-skchirp"]
+  chatTriggers:
+    - chirp
+    - chirps
+    - chirped
+    - meow
+    - meows
+    - meowed
+    - mew
+    - mews
+    - mewed

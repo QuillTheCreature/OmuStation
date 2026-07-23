@@ -117,14 +117,22 @@
       collection: FelinidMeows
     Mew:
       collection: FelinidMews
-    Growl:
-      collection: FelinidGrowls
     Purr:
       collection: FelinidPurrs
     Mars:
       collection: Mars
     Wurble:
       collection: Wurble
+    # Byrd begin
+    ShadowkinRumble:
+      collection: ShadowkinRumbles
+    ShadowkinGrowl:
+      collection: ShadowkinGrowls
+    ShadowkinTrill:
+      collection: ShadowkinTrills
+    ShadowkinChirp:
+      collection: ShadowkinChirps
+    # Byrd end
     Gulp: # Goob
       path: /Audio/_Goobstation/Voice/gulpexotic.ogg
     Surprised: # Goob
@@ -169,14 +177,22 @@
       collection: FelinidMeows
     Mew:
       collection: FelinidMews
-    Growl:
-      collection: FelinidGrowls
     Purr:
       collection: FelinidPurrs
     Mars:
       collection: Mars
     Wurble:
       collection: Wurble
+    # Byrd begin
+    ShadowkinRumble:
+      collection: ShadowkinRumbles
+    ShadowkinGrowl:
+      collection: ShadowkinGrowls
+    ShadowkinTrill:
+      collection: ShadowkinTrills
+    ShadowkinChirp:
+      collection: ShadowkinChirps
+    # Byrd end
     Gulp: # Goob
       path: /Audio/_Goobstation/Voice/gulpexotic.ogg
     Surprised: # Goob
